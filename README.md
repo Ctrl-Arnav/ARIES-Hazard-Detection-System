@@ -1,5 +1,7 @@
  # ARIES
 
+(Please also refer to https://github.com/Ctrl-Arnav/Active-Threat-Fire-Detection-Model-YOLOv8)
+
 Advanced Real-Time Intelligence & Emergency System
 
 Existing safety sensors are reactive and context-blind. ARIES turns "dumb" camera infrastructure into a proactive, intelligent emergency grid that understands not just that a hazard is happening, but how severe it is and who is at risk.
